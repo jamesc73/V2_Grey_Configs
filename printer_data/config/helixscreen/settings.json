@@ -44,6 +44,9 @@
   },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Cube_8m19s_0.6mm_nozzle_0.2mm_layer_Polymaker ABS - Stealth Changer.gcode\",\"job_id\":\"000001\",\"object_height\":2.34,\"start_time\":1783812791.1590981}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -70,6 +73,9 @@
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
+      "filament": {
+        "legacy_tool_import_done": true
+      },
       "filament_sensors": {},
       "hardware": {
         "expected": [
@@ -91,7 +97,7 @@
             "fan_generic filter"
           ],
           "filament_sensors": [
-            "filament_switch_sensor tool_start",
+            "filament_switch_sensor extruder_tool_start",
             "filament_switch_sensor bypass",
             "filament_switch_sensor Turtle_1_expanded",
             "filament_switch_sensor Turtle_1_compressed",
@@ -129,7 +135,7 @@
             "temperature_fan pi_fan",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-07-11T19:40:29Z"
+          "timestamp": "2026-12-30T01:28:19Z"
         },
         "optional": [
           "neopixel caselight"
@@ -140,22 +146,56 @@
         "hotend": "extruder"
       },
       "leds": {
-        "auto_state": {},
+        "auto_paired_bases": [
+          "LIGHTS",
+          "SET_LOGO_LEDS",
+          "SET_NOZZLE_LEDS"
+        ],
+        "auto_state": {
+          "strips": [
+            "neopixel sb_leds",
+            "output_pin caselight"
+          ]
+        },
         "color_presets": [
-          "#FFFFFF",
-          "#FFD700",
-          "#FF6B35",
-          "#4FC3F7",
           "#FF4444",
+          "#FF6B35",
           "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
           "#9C27B0",
-          "#00BCD4"
+          "#FF4081"
         ],
         "last_brightness": 100,
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
-        "macro_devices": [],
+        "macro_devices": [
+          {
+            "name": "Set Logo LEDs",
+            "off_macro": "SET_LOGO_LEDS_OFF",
+            "on_macro": "SET_LOGO_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "Set Nozzle LEDs",
+            "off_macro": "SET_NOZZLE_LEDS_OFF",
+            "on_macro": "SET_NOZZLE_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "Lights",
+            "off_macro": "LIGHTS_OFF",
+            "on_macro": "LIGHTS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
         "selected": [],
         "selected_strips": [
           "neopixel sb_leds",
@@ -298,7 +338,7 @@
   },
   "tour": {
     "completed": true,
-    "last_seen_version": 1
+    "last_seen_version": 2
   },
   "ui": {},
   "wizard_completed": true
