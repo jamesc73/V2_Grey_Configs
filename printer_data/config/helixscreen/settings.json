@@ -151,6 +151,11 @@
           "SET_LOGO_LEDS",
           "SET_NOZZLE_LEDS"
         ],
+        "auto_state": {
+          "strips": [
+            "output_pin caselight"
+          ]
+        },
         "color_presets": [
           "#FF4444",
           "#FF6B35",
@@ -164,6 +169,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
+        "light_button_pending": "output_pin caselight",
         "macro_devices": [
           {
             "name": "Set Logo LEDs",
@@ -192,7 +198,7 @@
         ],
         "selected": [],
         "startup_brightness": 80,
-        "strip": ""
+        "strip": "output_pin caselight"
       },
       "maintenance": {
         "meters": {
